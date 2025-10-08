@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDARSHAN - UI/UX Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Overlay -->
+    <div class="background-overlay"></div>
+
+    <!-- Main Laptop Section -->
+    <div class="main-section">
+        <div class="container">
+            <!-- Left Side - 3D Text -->
+            <div class="text-section">
+                <div class="name-3d">SUDARSHAN</div>
+                <div class="title-3d">UI/UX Designer</div>
+                <div class="subtitle-3d">Creating Digital Experiences</div>
+            </div>
+
+            <!-- Right Side - Laptop -->
+            <div class="laptop-section">
+                <div id="scene">
+                    <div class="laptop">
+                        <div class="lid">
+                            <div class="top"></div>
+                            <div class="inner">
+                                <!-- Laptop Top Bar -->
+                                <div class="laptop-top-bar">
+                                    <div class="laptop-time">14:25</div>
+                                    <div class="laptop-icons">
+                                        <span class="laptop-icon">📶</span>
+                                        <span class="laptop-icon">🔋</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="camera"></div>
+                                <div class="screen">
+                                    <!-- Main Screen -->
+                                    <div class="screen-content active" id="main-screen">
+                                        <div class="main-content">
+                                            <div class="content-left">
+                                                <div class="welcome-text">
+                                                    <h2>Welcome to My Portfolio</h2>
+                                                    <p>Explore my work and experiences through this interactive interface</p>
+                                                </div>
+                                                <div class="feature-list">
+                                                    <div class="feature-item" data-page="projects">
+                                                        <span class="feature-icon">💼</span>
+                                                        <span>View Projects</span>
+                                                    </div>
+                                                    <div class="feature-item" data-page="resume">
+                                                        <span class="feature-icon">📄</span>
+                                                        <span>Check Resume</span>
+                                                    </div>
+                                                    <div class="feature-item" data-page="contact">
+                                                        <span class="feature-icon">📞</span>
+                                                        <span>Get in Touch</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="content-right">
+                                                <h2>My Portfolio</h2>
+                                                <div class="pages-container">
+                                                    <div class="page-box" data-page="projects">
+                                                        <div class="page-icon">💼</div>
+                                                        <h3>Projects</h3>
+                                                        <p>View my work</p>
+                                                    </div>
+                                                    <div class="page-box" data-page="resume">
+                                                        <div class="page-icon">📄</div>
+                                                        <h3>Resume</h3>
+                                                        <p>Download CV</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Projects Screen -->
+                                    <div class="screen-content" id="projects-screen">
+                                        <button class="back-btn" data-back="main">
+                                            <span>←</span> Back to Main
+                                        </button>
+                                        <h2>My Projects</h2>
+                                        <p>Click on any project to view details</p>
+                                        <div class="projects-grid">
+                                            <div class="project-item" data-project="1">
+                                                <div class="project-icon">🛒</div>
+                                                <h3>E-Commerce Website</h3>
+                                                <p>Full-stack development with React & Node.js</p>
+                                                <div class="project-tech">
+                                                    <span>React</span>
+                                                    <span>Node.js</span>
+                                                    <span>MongoDB</span>
+                                                </div>
+                                            </div>
+                                            <div class="project-item" data-project="2">
+                                                <div class="project-icon">📱</div>
+                                                <h3>Mobile App UI</h3>
+                                                <p>User interface design for fitness application</p>
+                                                <div class="project-tech">
+                                                    <span>Figma</span>
+                                                    <span>React Native</span>
+                                                    <span>Firebase</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Resume Screen -->
+                                    <div class="screen-content" id="resume-screen">
+                                        <button class="back-btn" data-back="main">
+                                            <span>←</span> Back to Main
+                                        </button>
+                                        <h2>Professional Experience</h2>
+                                        <div class="resume-info">
+                                            <div class="experience-item">
+                                                <h4>Senior UI/UX Designer</h4>
+                                                <div class="company">Tech Solutions Inc.</div>
+                                                <div class="date">2020 - Present</div>
+                                                <p>Lead designer for web and mobile applications, collaborating with cross-functional teams to deliver user-centered solutions.</p>
+                                            </div>
+                                        </div>
+                                        <div class="download-section">
+                                            <button class="download-btn" onclick="downloadResume()">
+                                                📄 Download Resume
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Contact Screen -->
+                                    <div class="screen-content" id="contact-screen">
+                                        <button class="back-btn" data-back="main">
+                                            <span>←</span> Back to Main
+                                        </button>
+                                        <h2>Get In Touch</h2>
+                                        <div class="contact-methods">
+                                            <div class="contact-method">
+                                                <div class="contact-icon">📧</div>
+                                                <h3>Email</h3>
+                                                <p>sudarshan.design@email.com</p>
+                                                <button class="contact-btn" data-action="email">Send Email</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glare"></div>
+                        </div>
+                        <div class="base"></div>
+                        <div class="hinges"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional 3D Pages Section -->
+    <div class="additional-pages">
+        <!-- Project Summary Page -->
+        <section class="page-3d project-summary-page" id="project-summary">
+            <div class="page-3d-content">
+                <div class="page-3d-header">
+                    <h2 class="page-3d-title">Project Summary</h2>
+                    <div class="page-3d-subtitle">Complete Project Overview</div>
+                </div>
+                <div class="page-3d-body">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-highlights">
+                        <h3>Recent Project Highlights</h3>
+                        <div class="highlights-grid">
+                            <div class="highlight-card">
+                                <div class="highlight-icon">🎯</div>
+                                <h4>E-Commerce Platform</h4>
+                                <p>Built scalable e-commerce solution with React and Node.js</p>
+                            </div>
+                            <div class="highlight-card">
+                                <div class="highlight-icon">📱</div>
+                                <h4>Mobile App Design</h4>
+                                <p>Designed intuitive fitness tracking mobile application</p>
+                            </div>
+                            <div class="highlight-card">
+                                <div class="highlight-icon">🚀</div>
+                                <h4>Brand Identity</h4>
+                                <p>Created complete brand identity for tech startup</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section class="page-3d about-page" id="about">
+            <div class="page-3d-content">
+                <div class="page-3d-header">
+                    <h2 class="page-3d-title">About Me</h2>
+                    <div class="page-3d-subtitle">Creative UI/UX Designer</div>
+                </div>
+                <div class="page-3d-body">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p>I'm a passionate UI/UX designer with over 3 years of experience creating digital experiences that users love. I specialize in creating intuitive interfaces that balance aesthetics with functionality.</p>
+                            
+                            <div class="skills-section">
+                                <h3>Core Skills</h3>
+                                <div class="skills-grid">
+                                    <div class="skill-item">
+                                        <span class="skill-name">UI Design</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 95%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <span class="skill-name">UX Research</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 88%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <span class="skill-name">Prototyping</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 92%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <span class="skill-name">Frontend Development</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 85%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <div class="profile-3d">
+                                <div class="profile-shape"></div>
+                                <div class="profile-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Page -->
+        <section class="page-3d contact-us-page" id="contact-us">
+            <div class="page-3d-content">
+                <div class="page-3d-header">
+                    <h2 class="page-3d-title">Contact Us</h2>
+                    <div class="page-3d-subtitle">Let's Work Together</div>
+                </div>
+                <div class="page-3d-body">
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon-large">📧</div>
+                                <h3>Email</h3>
+                                <p>sudarshan.design@email.com</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon-large">📱</div>
+                                <h3>Phone</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon-large">📍</div>
+                                <h3>Location</h3>
+                                <p>San Francisco, CA</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form-3d">
+                            <h3>Send Message</h3>
+                            <form class="form-3d">
+                                <div class="form-group-3d">
+                                    <input type="text" placeholder="Your Name" class="form-input-3d">
+                                </div>
+                                <div class="form-group-3d">
+                                    <input type="email" placeholder="Your Email" class="form-input-3d">
+                                </div>
+                                <div class="form-group-3d">
+                                    <textarea placeholder="Your Message" class="form-input-3d" rows="4"></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn-3d">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="page-navigation">
+        <div class="nav-dots">
+            <button class="nav-dot active" data-page="project-summary"></button>
+            <button class="nav-dot" data-page="about"></button>
+            <button class="nav-dot" data-page="contact-us"></button>
+        </div>
+    </div>
+
+    <!-- Instructions -->
+    <div class="instructions">
+        <p>💡 <strong>Tips:</strong> Press ENTER to open/close laptop • Scroll to explore 3D pages • Click navigation dots</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
